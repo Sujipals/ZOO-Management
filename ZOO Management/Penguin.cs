@@ -7,7 +7,8 @@ using System.Threading.Tasks;
 namespace ZOO_Management
 {
     public class Penguin: Animal//Arv fra Animal klassen
-    {//Subklasse af Animal
+    {
+        //Subklasse af Animal
         public Penguin(string name, DateTime birthDate) //Konstruktor med parametre
             : base(name, "Penguin", birthDate) { }//Kalder base konstruktøren med art som "Penguin"
         public override void MakeSound() => Console.WriteLine($"{Name} squawks: Squawk!");//Overskriver den abstrakte metode fra Animal klassen

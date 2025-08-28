@@ -1,0 +1,78 @@
+INDKAPSLING(Encapsulation): At skjule data(felter) og kun give adgang via properties/metoder. Formålet er at beskytte data og sikre kontrol over, hvordan de ændres.
+Eksempel:
+public class Konto
+{
+	private double saldo;
+	public void Indsæt(double beløb)
+	{
+	 if  (beløb > 0)
+	 saldo += beløb;
+	}
+	public double HentSaldo()
+	{
+	 return saldo;
+	}
+}
+NEDARVNING(Inheritance):
+En klasse kan arve egenskaber og metoder fra en anden klasse. Formålet er genbrug af kode og at skab relationer mellem klasser. 
+Eksempel:
+public class Person
+{
+	public string Navn { get; set; }
+}
+public class Kunde : Person
+{
+	public string KundeId { get; set,}
+}
+public class Ansat : Person
+{
+	public double Løn { get; set;}
+}
+POLYMORFI(Polymorphism):
+At man kan bruge samme metode-navn men få forskellig opførsel afhængigt af objektet. Det kan ske via overriding (virker i arv) eller overloading (samme metode med froskellige parametre). 
+Eksempel:
+public  class Dyr
+{
+	public virtual void Lyd()
+	 {
+	   Console.WriteLine("Et dyr laver en lyd");
+	 }
+}
+public  class Hund : Dyr
+{
+	public override void Lyd()
+	 {
+	   Console.WriteLine("Hunden siger: Vov!");
+	 }
+}
+public class Kat : Dyr
+{
+	public override void Lyd()
+	{
+	 Console.WriteLine("Katten siger: Miau!");
+	}
+}
+ABSTRAKTION(Abstraction):
+At fokusere på det vigtigste (hvad et objekt kan), uden at afsløre detaljerne(hvordan det virker). Laves ofte via abstrakte klaser eller interfaces.
+Eksempel:
+public abstract class Transportmiddel
+{
+	public abstract void Kør();
+}
+public class Bil : Transportmiddel
+{
+	public override void kør()
+	{
+	  Console.WriteLine("Bilen kører på vejen");
+	}
+}
+public class Fly : Transportmiddel
+{
+	public override void Kør()
+	{
+	  Console.WriteLine("Flyet flyver i luften");
+	}
+}
+
+
+

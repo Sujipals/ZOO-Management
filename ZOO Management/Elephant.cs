@@ -8,7 +8,6 @@ namespace ZOO_Management
 {
     public class Elephant: Animal//Subklasse af Animal
     {//Arv fra Animal klassen
-
         public Elephant(string name, DateTime birthDate) //Konstruktor med parametre
             : base(name, "Elephant", birthDate) { }//Kalder base konstruktøren med art som "Elephant"
 

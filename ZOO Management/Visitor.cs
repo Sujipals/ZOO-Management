@@ -24,7 +24,7 @@ namespace ZOO_Management
             //Besøger hele zooen og lister alle dyr
             Console.WriteLine(",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,");
             //Viser en linje for at adskille besøg
-            Console.WriteLine($"{Name} is visiting the {zoo.Name} Zoo.");
+            Console.WriteLine($"{Name} is visiting the {zoo.Name} Zoo.\n");
             //Viser en besked om at gæsten besøger zooen
             zoo.ListAllAnimals();//Lister alle dyr i zooen
         }
@@ -34,7 +34,7 @@ namespace ZOO_Management
         {
             //Besøger en specifik indhegning og lister dyr i den
             Console.WriteLine();//Tom linje for bedre læsbarhed
-            Console.WriteLine($"{Name} is visiting the {enclosure.Name} enclosure.");//Viser en besked om at gæsten besøger indhegningen
+            Console.WriteLine($"{Name} is visiting the {enclosure.Name} enclosure.\n");//Viser en besked om at gæsten besøger indhegningen
             
             enclosure.ListAnimals();//Lister alle dyr i den specifikke indhegning
         }
