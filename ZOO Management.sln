@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZOO Management", "ZOO Management\ZOO Management.csproj", "{4DAE4068-07D5-4B19-875F-D2F65495DEC3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4DAE4068-07D5-4B19-875F-D2F65495DEC3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4DAE4068-07D5-4B19-875F-D2F65495DEC3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4DAE4068-07D5-4B19-875F-D2F65495DEC3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4DAE4068-07D5-4B19-875F-D2F65495DEC3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6077139C-6927-40DA-A340-153B10C9F989}
+	EndGlobalSection
+EndGlobal
