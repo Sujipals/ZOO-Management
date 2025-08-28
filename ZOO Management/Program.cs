@@ -4,6 +4,7 @@ using System.Linq;
 using System.Net.Http.Headers;
 using System.Text;
 using System.Threading.Tasks;
+using System.Threading;
 using System.Xml;
 
 
@@ -97,11 +98,26 @@ namespace ZOO_Management
                                 animal.MakeSound();//Kald MakeSound metode på hvert dyr 
                         break;
                     case 7://Daglig rutine (fodre + rengør + lyde)
+                        Console.WriteLine($"---Daily Routine started at  {DateTime.Now:HH:mm:ss} ---\n");
+                        Console.WriteLine($"[{DateTime.Now:HH.mm:ss}] Bob starts feeding animals...");
                         bob.FeedAnimals();//Kald FeedAnimals metode på bob objektet 
+                        Thread.Sleep(2000);//vent 2 sekunder
+
+                        Console.WriteLine($"[{DateTime.Now:HH:mm:ss}] Bob starts cleaning enclosure...");
                         bob.CleanEnclosure();//Kald CleanEnclosure metode på bob objektet
+                        Thread.Sleep(2000); // venter 2 sekunder
+                        
+                        Console.WriteLine($"[{DateTime.Now:HH:mm:ss}] Animals start making sounds...");
                         foreach (var enc in zoo.Enclosures)//Loop igennem alle indhegninger i zoo
+                        {
                             foreach (var animal in enc.Animals)//Loop igennem alle dyr i indhegningen
+                            {
+                                Thread.Sleep(1500);// venter 1,5 sekunder mellem dyrene
+                                Console.Write($"[{DateTime.Now:HH:mm:ss}] ");
                                 animal.MakeSound();//Kald MakeSound metode på hvert dyr
+                            }
+                        }
+                        Console.WriteLine($"\n--- Daily Routine finished at {DateTime.Now:HH:mm:ss} ---");
                         break;
                     case 8://Gem zoo til fil som zoo.json for at kunne indlæse den igen
                         zoo.SaveToFile("zoo.json");//Kald SaveToFile metode på zoo objektet med filnavn som parameter
